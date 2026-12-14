@@ -1,0 +1,15 @@
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+/build/
+
+# Debugging
+core
+core.*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
